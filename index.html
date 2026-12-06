@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sahulat connects you with trusted home service professionals.">
+    <title>SAHULAT | Home Services</title>
+    <link rel="icon" type="image/webp" href="icon1.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="#home" class="brand">
+            <span>SAHULAT</span>
+        </a>
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#providers">Providers</a>
+            <a href="#booking">Booking</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#booking" class="btn btn-primary">Book a Service</a>
+    </div>
+</header>
+
+<main>
+
+<section class="hero-section" id="home">
+    <div class="container hero-grid">
+        <div>
+            <span class="eyebrow">Your Home, Our Responsibility</span>
+            <h1 class="hero-title">Reliable Home Services <span>Made Simple.</span></h1>
+            <p>Find skilled professionals for your everyday home needs. From plumbing and electrical repairs to cleaning and healthcare, Sahulat brings convenient services closer to you.</p>
+            <div class="flex flex-wrap gap-3">
+                <a href="#services" class="btn btn-primary">Explore Services</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="flex flex-wrap gap-6 mt-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-green-800">8+</h3>
+                    <p>Home Services</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-green-800">8</h3>
+                    <p>Sample Providers</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-green-800">24/7</h3>
+                    <p>Easy Access</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <img class="hero-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000" alt="Beautiful modern home interior">
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container hero-grid">
+        <div>
+            <img class="hero-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000" alt="Comfortable and welcoming home">
+        </div>
+        <div>
+            <span class="section-tag">About Sahulat</span>
+            <h2 class="section-heading">Making Everyday Home Services Easier</h2>
+            <p class="section-description">Sahulat is a home services platform concept designed to connect customers with service professionals in one convenient place. Instead of searching in different places, customers can explore services, view provider profiles, and submit a booking request through one simple website.</p>
+            <p class="section-description">Our aim is to make everyday tasks more convenient by bringing different home services together in an organized and user-friendly platform.</p>
+            <a href="#services" class="btn btn-primary">Discover Our Services</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Our Services</span>
+            <h2 class="section-heading">Services for Every Home</h2>
+            <p class="section-description">Explore a range of home services designed to help you manage repairs, maintenance, cleaning, and everyday needs.</p>
+        </div>
+        <div class="service-grid">
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=700" alt="Electrician repairing electrical equipment">
+                <h3 class="card-heading">Electrical Services</h3>
+                <p class="card-description">Get help with electrical wiring, lighting installation, switch repairs, fan installation, circuit issues, and other household electrical maintenance. A qualified electrician can help identify problems and restore convenience in your home.</p>
+                <button class="service-button" onclick="showServiceAlert('Electrical Services')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=700" alt="Plumbing tools and plumbing work">
+                <h3 class="card-heading">Plumbing Services</h3>
+                <p class="card-description">Find help for leaking taps, blocked drains, pipe repairs, water pressure problems, washroom fittings, and kitchen plumbing. Keep your home's water systems working properly with professional assistance.</p>
+                <button class="service-button" onclick="showServiceAlert('Plumbing Services')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700" alt="Professional home cleaning">
+                <h3 class="card-heading">Home Cleaning</h3>
+                <p class="card-description">Make your home fresh and comfortable with cleaning assistance. Services can include room cleaning, kitchen cleaning, bathroom cleaning, dust removal, floor cleaning, and general household organization.</p>
+                <button class="service-button" onclick="showServiceAlert('Home Cleaning')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700" alt="Healthcare professional">
+                <h3 class="card-heading">Home Healthcare</h3>
+                <p class="card-description">Explore home healthcare assistance such as nursing support, basic patient care, elderly assistance, and suitable home visits. Medical services should always be provided by appropriately qualified healthcare professionals.</p>
+                <button class="service-button" onclick="showServiceAlert('Home Healthcare')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700" alt="Home maintenance work">
+                <h3 class="card-heading">Home Maintenance</h3>
+                <p class="card-description">Take care of everyday household maintenance, including minor repairs, door adjustments, fixture installation, furniture repairs, and general home improvement tasks.</p>
+                <button class="service-button" onclick="showServiceAlert('Home Maintenance')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=700" alt="Painting a home wall">
+                <h3 class="card-heading">Painting Services</h3>
+                <p class="card-description">Refresh your living space with interior and exterior painting assistance. Get help with wall preparation, repainting, touch-ups, color changes, and finishing work for your home.</p>
+                <button class="service-button" onclick="showServiceAlert('Painting Services')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=700" alt="Appliance repair technician">
+                <h3 class="card-heading">Appliance Repair</h3>
+                <p class="card-description">Find assistance for common household appliance problems involving washing machines, refrigerators, air conditioners, microwaves, and other everyday electrical appliances.</p>
+                <button class="service-button" onclick="showServiceAlert('Appliance Repair')">Explore Service</button>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700" alt="Teacher helping a student learn">
+                <h3 class="card-heading">Home Tutoring</h3>
+                <p class="card-description">Support students with home tutoring for school subjects, homework assistance, exam preparation, language learning, and personalized educational guidance.</p>
+                <button class="service-button" onclick="showServiceAlert('Home Tutoring')">Explore Service</button>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="section" id="providers">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Our Providers</span>
+            <h2 class="section-heading">Meet Our Sample Professionals</h2>
+            <p class="section-description">Explore example provider profiles with their service categories, experience, and estimated prices. These are demonstration profiles for the project.</p>
+        </div>
+        <div class="provider-grid">
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700" alt="Sample electrician provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Ahmed Khan</h3>
+                <p>Electrician</p>
+                <p>Experience: 5 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 1,000+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Ahmed Khan')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700" alt="Sample plumber provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Usman Ali</h3>
+                <p>Plumber</p>
+                <p>Experience: 6 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 800+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Usman Ali')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=700" alt="Sample cleaning provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Sara Ahmed</h3>
+                <p>Home Cleaning</p>
+                <p>Experience: 4 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 1,500+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Sara Ahmed')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700" alt="Sample healthcare provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Dr. Ayesha</h3>
+                <p>Home Healthcare</p>
+                <p>Experience: 7 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 2,000+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Dr. Ayesha')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700" alt="Sample maintenance provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Bilal Ahmed</h3>
+                <p>Home Maintenance</p>
+                <p>Experience: 5 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 1,200+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Bilal Ahmed')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=700" alt="Sample painting provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Hassan Raza</h3>
+                <p>Painting</p>
+                <p>Experience: 8 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 2,500+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Hassan Raza')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=700" alt="Sample appliance repair provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Fahad Malik</h3>
+                <p>Appliance Repair</p>
+                <p>Experience: 6 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 1,500+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Fahad Malik')">Book Now</button>
+            </article>
+
+            <article class="provider-card">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=700" alt="Sample home tutor provider">
+                <span class="verified">Demo Profile</span>
+                <h3>Mariam Khan</h3>
+                <p>Home Tutoring</p>
+                <p>Experience: 5 Years</p>
+                <p>Location: Karachi</p>
+                <p>Estimated Price: Rs. 1,000+</p>
+                <button class="btn btn-primary" onclick="showProviderAlert('Mariam Khan')">Book Now</button>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="section" id="why-us">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Why Choose Us</span>
+            <h2 class="section-heading">Why Choose Sahulat?</h2>
+            <p class="section-description">A simple way to explore different home services in one place.</p>
+        </div>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <h3>Easy Service Discovery</h3>
+                <p>Explore different service categories without searching across multiple platforms.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Provider Information</h3>
+                <p>View sample provider profiles with service details, experience, and estimated prices.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Simple Booking Form</h3>
+                <p>Enter your details and preferred service using a straightforward booking form.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Multiple Categories</h3>
+                <p>Find electrical, plumbing, cleaning, healthcare, and other household service categories.</p>
+            </article>
+            <article class="feature-card">
+                <h3>User-Friendly Design</h3>
+                <p>Navigate through clearly organized sections with a simple and readable interface.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Convenient Access</h3>
+                <p>Explore the website on desktop, tablet, or mobile devices.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="booking">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Book a Service</span>
+            <h2 class="section-heading">Request Your Home Service</h2>
+            <p class="section-description">Complete the form below with your details and preferred service.</p>
+        </div>
+        <div class="booking-layout">
+            <div class="booking-card">
+                <h3>How It Works</h3>
+                <p>Choose a service, provide your contact details, and select your preferred date and time. This form demonstrates the booking experience for the Sahulat project.</p>
+                <div class="mt-6 space-y-4">
+                    <div>
+                        <h4 class="font-bold text-green-800">01. Choose a Service</h4>
+                        <p>Select the type of home service you need.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-green-800">02. Enter Your Details</h4>
+                        <p>Provide your name, phone number, and area.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-green-800">03. Submit Your Request</h4>
+                        <p>Review your information and submit the demo form.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="form-card">
+                <h3>Booking Form</h3>
+                <form class="booking-form" onsubmit="return bookingAlert()">
+                    <div>
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName" name="customerName" placeholder="Enter your full name" required>
+                    </div>
+                    <div>
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" placeholder="03XXXXXXXXX" pattern="03[0-9]{9}" title="Enter a valid 11-digit Pakistani mobile number starting with 03" required>
+                    </div>
+                    <div>
+                        <label for="serviceType">Select Service</label>
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Choose a service</option>
+                            <option>Electrical Services</option>
+                            <option>Plumbing Services</option>
+                            <option>Home Cleaning</option>
+                            <option>Home Healthcare</option>
+                            <option>Home Maintenance</option>
+                            <option>Painting Services</option>
+                            <option>Appliance Repair</option>
+                            <option>Home Tutoring</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="customerArea">Your Area</label>
+                        <input type="text" id="customerArea" name="customerArea" placeholder="Enter your area" required>
+                    </div>
+                    <div>
+                        <label for="bookingDate">Preferred Date</label>
+                        <input type="date" id="bookingDate" name="bookingDate" required>
+                    </div>
+                    <div>
+                        <label for="bookingTime">Preferred Time</label>
+                        <select id="bookingTime" name="bookingTime" required>
+                            <option value="">Select time</option>
+                            <option>Morning (9 AM - 12 PM)</option>
+                            <option>Afternoon (12 PM - 4 PM)</option>
+                            <option>Evening (4 PM - 8 PM)</option>
+                        </select>
+                    </div>
+                    <div class="form-full">
+                        <label for="bookingNotes">Additional Details</label>
+                        <textarea id="bookingNotes" name="bookingNotes" placeholder="Describe your service requirement"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="data-pack">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Sahulat Data Pack</span>
+            <h2 class="section-heading">Platform Overview</h2>
+            <p class="section-description">The following categories represent the main data areas a complete home services platform could manage.</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card">
+                <h3>Customers</h3>
+                <p>Customer profiles and contact details</p>
+            </div>
+            <div class="data-card">
+                <h3>Providers</h3>
+                <p>Service professional profiles</p>
+            </div>
+            <div class="data-card">
+                <h3>Services</h3>
+                <p>Available home service categories</p>
+            </div>
+            <div class="data-card">
+                <h3>Bookings</h3>
+                <p>Customer service requests</p>
+            </div>
+            <div class="data-card">
+                <h3>Payments</h3>
+                <p>Payment information and records</p>
+            </div>
+            <div class="data-card">
+                <h3>Reviews</h3>
+                <p>Customer feedback and ratings</p>
+            </div>
+            <div class="data-card">
+                <h3>Availability</h3>
+                <p>Provider schedules and time slots</p>
+            </div>
+            <div class="data-card">
+                <h3>Support</h3>
+                <p>Customer assistance and help</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="faq">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">FAQs</span>
+            <h2 class="section-heading">Frequently Asked Questions</h2>
+            <p class="section-description">Some common questions about the Sahulat platform.</p>
+        </div>
+        <div class="faq-list">
+            <article class="faq-item">
+                <h3>What is Sahulat?</h3>
+                <p>Sahulat is a home services platform concept that helps users explore different household services and sample service provider profiles.</p>
+            </article>
+            <article class="faq-item">
+                <h3>Which services are available?</h3>
+                <p>The demonstration website includes electrical services, plumbing, home cleaning, healthcare, maintenance, painting, appliance repair, and home tutoring.</p>
+            </article>
+            <article class="faq-item">
+                <h3>How can I request a service?</h3>
+                <p>Visit the booking section, enter your contact details, select a service, choose a preferred date and time, and submit the form.</p>
+            </article>
+            <article class="faq-item">
+                <h3>Are the provider profiles real?</h3>
+                <p>No. The profiles and prices shown on this hackathon demonstration website are sample information.</p>
+            </article>
+            <article class="faq-item">
+                <h3>Does Sahulat accept online payments?</h3>
+                <p>The current demonstration version does not have a connected payment gateway. The payments category represents a planned platform feature.</p>
+            </article>
+            <article class="faq-item">
+                <h3>Can I use Sahulat on my phone?</h3>
+                <p>Yes. The website layout is designed to adapt to mobile phones, tablets, and desktop screens.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="container text-center">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-heading">Need Help Finding a Service?</h2>
+        <p class="section-description">Explore Sahulat and discover a simpler way to find home services.</p>
+        <button class="btn btn-primary" onclick="showContactAlert()">Contact Sahulat</button>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3>SAHULAT</h3>
+                <p>Your everyday home services in one convenient place. Explore, compare sample providers, and request the services you need.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#providers">Providers</a>
+            </div>
+            <div>
+                <h3>Our Services</h3>
+                <a href="#services">Electrical</a>
+                <a href="#services">Plumbing</a>
+                <a href="#services">Cleaning</a>
+                <a href="#services">Healthcare</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Karachi, Pakistan</p>
+                <p>Home Services Platform</p>
+                <a href="#booking">Request a Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Sahulat. Hackathon Demonstration Project. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="script.js"></script>
+</body>
+</html>
